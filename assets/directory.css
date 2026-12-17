@@ -1,0 +1,51 @@
+.smd-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin-bottom: 1rem;
+}
+
+.smd-filters input,
+.smd-filters select,
+.smd-filters button {
+	padding: 0.5rem 0.75rem;
+	font: inherit;
+}
+
+.smd-filters input[type="search"] {
+	flex: 1 1 220px;
+}
+
+.smd-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 1rem;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.smd-card {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	padding: 1rem;
+	border: 1px solid #e2e4e7;
+	border-radius: 8px;
+}
+
+.smd-card img {
+	width: 64px;
+	height: 64px;
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+.smd-meta {
+	color: #646970;
+	font-size: 0.875em;
+}
+
+.smd-pagination {
+	margin-top: 1.5rem;
+}
